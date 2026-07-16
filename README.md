@@ -24,6 +24,7 @@
 全球大约168 个奖项 (16 种子 + 52 重点档案 + 100 扩展候选人),覆盖全部 10 大战略分类,官网链接全收录。
 
 串成 4 个工作流 + 单奖项 8 步端到端 + 年度 12 月节奏 + 数据库四阶段建设等
+如何用：
 
 # 科技公司 8 月找 AI 相关奖
 python score_awards.py --category "Technology & R&D" --industry AI --month 8 --min-score 60
